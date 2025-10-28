@@ -110,5 +110,12 @@ Desktop.ini
 # tmp folder
 tmp/
 
+# Build outputs
+build_ios/Build/
+build_ios/Frameworks/
+DenoiserFramework/
+*.xcframework/
+*.framework/
+
 .vscode/
 .idea/

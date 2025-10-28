@@ -1,0 +1,8 @@
+Build/
+Frameworks/
+*.xcworkspace
+xcuserdata/
+.DS_Store
+*.swp
+*.swo
+*~
