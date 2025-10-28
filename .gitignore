@@ -109,3 +109,6 @@ Desktop.ini
 
 # tmp folder
 tmp/
+
+.vscode/
+.idea/
