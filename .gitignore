@@ -1,0 +1,111 @@
+# Xcode
+*.swp
+*.lock
+*.tmp
+*~
+
+# Xcode - build products
+build/
+*.xcscmblueprint
+
+# Xcode - DerivedData
+DerivedData/
+
+# Xcode - IDE
+*.xcbkptlist
+*.xcuserstate
+*.xccheckout
+*.xcscmblueprint
+
+# Xcode - iOS
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Xcode - macOS
+*.dmg
+
+# Xcode - Swift Package Manager
+.build/
+
+# Xcode - SwiftPM
+Packages/
+
+# Xcode - CocoaPods
+Pods/
+
+# Xcode - Carthage
+Carthage/
+
+# Xcode - SwiftLint
+.swiftlint.yml
+
+# Xcode - fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Xcode - Codecov
+codecov.yml
+
+# Xcode - Jazzy
+docs/
+
+# Xcode - Bundle
+*.bundle
+
+# Xcode - Archive
+*.xcarchive
+
+# Xcode - Playgrounds
+*.playground/
+
+# Xcode - Project
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+
+# Xcode - Workspace
+*.xcworkspace/xcuserdata/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Thumbnails
+._*
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+
+# Temporary files
+*.tmp
+*.temp
+
+# Logs
+*.log
+
+# tmp folder
+tmp/
